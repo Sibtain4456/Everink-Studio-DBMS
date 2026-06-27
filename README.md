@@ -6,11 +6,11 @@ This repository contains a full-stack Database Management System (DBMS) develope
 
 
 
-\* \*\*Course:\*\* Database Management Systems (DBMS)
+Course: Database Management Systems (DBMS)
 
-\* \*\*Project Type:\*\* Academic Evaluation / Laboratory Submission
+Project Type: Academic Evaluation / Laboratory Submission
 
-\* \*\*Developer:\*\* Mohd Sibtain Raza Khan
+Developer: Mohd Sibtain Raza Khan
 
 \---
 
@@ -18,11 +18,11 @@ This repository contains a full-stack Database Management System (DBMS) develope
 
 \## 💻 Tech Stack
 
-\* \*\*Frontend:\*\* HTML5, CSS3 (Custom Dark Theme UI), JavaScript (Asynchronous Fetch API)
+Frontend: HTML5, CSS3 (Custom Dark Theme UI), JavaScript (Asynchronous Fetch API)
 
-\* \*\*Backend Framework:\*\* Python 3.10+, Flask
+Backend Framework: Python 3.10+, Flask
 
-\* \*\*Database Engine:\*\* SQLite 3
+Database Engine: SQLite 3
 
 
 
@@ -38,11 +38,11 @@ The system manages data across three core entities using an optimized relational
 
 
 
-\* \*\*Clients Table:\*\* Tracks member information (`Member ID`, `Full Name`, `Contact Information`).
+Clients Table: Tracks member information (`Member ID`, `Full Name`, `Contact Information`).
 
-\* \*\*Artists Table:\*\* Stores resident professional data (`Artist ID`, `Name`, `Specialty`, `Base Fee`).
+Artists Table: Stores resident professional data (`Artist ID`, `Name`, `Specialty`, `Base Fee`).
 
-\* \*\*Appointments Table:\*\* A transaction/junction log mapping clients to their selected artists. It dynamically calculates costs using the formula:
+Appointments Table: A transaction/junction log mapping clients to their selected artists. It dynamically calculates costs using the formula:
 
 &#x20; $$\\text{Total Cost} = \\text{Base Fee} \\times \\text{Number of Sessions}$$
 
@@ -54,11 +54,11 @@ The system manages data across three core entities using an optimized relational
 
 \## 🚀 Key Functional Modules
 
-\* \*\*Live Dashboard Metrics:\*\* Displays aggregate data including Total Revenue, Lead Artist, and Total Bookings directly compiled via SQL queries.
+Live Dashboard Metrics: Displays aggregate data including Total Revenue, Lead Artist, and Total Bookings directly compiled via SQL queries.
 
-\* \*\*Dynamic Booking Form:\*\* Submits transaction payloads asynchronously without breaking the page state.
+Dynamic Booking Form: Submits transaction payloads asynchronously without breaking the page state.
 
-\* \*\*Data Directories:\*\* Dedicated views rendering structural data arrays directly from the relational tables for both registered Artists and Clients.
+Data Directories: Dedicated views rendering structural data arrays directly from the relational tables for both registered Artists and Clients.
 
 
 
