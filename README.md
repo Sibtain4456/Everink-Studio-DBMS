@@ -1,20 +1,28 @@
-\# Everink Studio - DBMS Project
+\# Everink Studio | College DBMS Course Project
 
 
 
-Everink Studio is a full-stack Database Management System (DBMS) designed for tattoo or creative studios to manage clients, artists, and appointments seamlessly. It features a responsive dark-themed dashboard frontend integrated with a Python Flask backend powered by a SQLite database.
+This repository contains a full-stack Database Management System (DBMS) developed as an academic course project. The application is designed for tattoo and creative studios to seamlessly manage client records, artist assignments, and session bookings, demonstrating core relational database principles, structural design, and interface integration.
 
 
 
-\## 🚀 Features
+\* \*\*Course:\*\* Database Management Systems (DBMS)
 
-\* \*\*Interactive Dashboard:\*\* High-level view of Total Revenue, Lead Artists, and total active session bookings.
+\* \*\*Project Type:\*\* Academic Evaluation / Laboratory Submission
 
-\* \*\*Dynamic Booking System:\*\* Live calculations of session costs based on chosen artist's base rates ($\\text{Base Fee} \\times \\text{Sessions}$).
+\* \*\*Developer:\*\* Mohd Sibtain Raza Khan
 
-\* \*\*Real-time Statistics:\*\* Auto-updating booking logs and graphical representation of revenue growth.
+\---
 
-\* \*\*Database Architecture:\*\* Structured relational tables keeping clients, professional artists, and appointments thoroughly mapped.
+
+
+\## 💻 Tech Stack
+
+\* \*\*Frontend:\*\* HTML5, CSS3 (Custom Dark Theme UI), JavaScript (Asynchronous Fetch API)
+
+\* \*\*Backend Framework:\*\* Python 3.10+, Flask
+
+\* \*\*Database Engine:\*\* SQLite 3
 
 
 
@@ -22,25 +30,21 @@ Everink Studio is a full-stack Database Management System (DBMS) designed for ta
 
 
 
-\## 🛠️ Project Architecture \& Tech Stack
-
-\* \*\*Frontend:\*\* HTML5, CSS3 (Custom Dark Theme UI), JavaScript (Asynchronous API handling via fetch)
-
-\* \*\*Backend:\*\* Python 3.10+, Flask Framework
-
-\* \*\*Database:\*\* SQLite 3
+\## 🗄️ Relational Database Design
 
 
 
-\### Relational Schema Blueprint
+The system manages data across three core entities using an optimized relational structure:
 
-The backend utilizes an optimized structural layout:
 
-\* \*\*Clients:\*\* Captures member profile metrics (`Member ID`, `Full Name`, `Contact Information`).
 
-\* \*\*Artists:\*\* Tracks artist profile profiles (`Artist ID`, `Name`, `Specialty`, `Base Fee`).
+\* \*\*Clients Table:\*\* Tracks member information (`Member ID`, `Full Name`, `Contact Information`).
 
-\* \*\*Appointments:\*\* Junction log tracking bookings dynamically mapping clients directly to their scheduled artist.
+\* \*\*Artists Table:\*\* Stores resident professional data (`Artist ID`, `Name`, `Specialty`, `Base Fee`).
+
+\* \*\*Appointments Table:\*\* A transaction/junction log mapping clients to their selected artists. It dynamically calculates costs using the formula:
+
+&#x20; $$\\text{Total Cost} = \\text{Base Fee} \\times \\text{Number of Sessions}$$
 
 
 
@@ -48,11 +52,25 @@ The backend utilizes an optimized structural layout:
 
 
 
-\## 💻 Setup \& Installation Instructions
+\## 🚀 Key Functional Modules
+
+\* \*\*Live Dashboard Metrics:\*\* Displays aggregate data including Total Revenue, Lead Artist, and Total Bookings directly compiled via SQL queries.
+
+\* \*\*Dynamic Booking Form:\*\* Submits transaction payloads asynchronously without breaking the page state.
+
+\* \*\*Data Directories:\*\* Dedicated views rendering structural data arrays directly from the relational tables for both registered Artists and Clients.
 
 
 
-\### 1. Clone the Repository
+\---
+
+
+
+\## 🛠️ Installation \& Setup
+
+
+
+\### 1. Clone the Project
 
 ```bash
 
