@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EverInk Studio | DBMS Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fas fa-pen-nib"></i>
+                <span>EverInk Studio</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active" data-page="dashboard"><i class="fas fa-chart-line"></i> Dashboard</li>
+                <li data-page="orders"><i class="fas fa-calendar-alt"></i> New Booking</li>
+                <li data-page="menu"><i class="fas fa-user-tie"></i> Artists</li>
+                <li data-page="customers"><i class="fas fa-user-friends"></i> Clients</li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header>
+                <h1 id="page-title">Dashboard</h1>
+                <div class="user-profile">
+                    <span id="current-date"></span>
+                    <div class="avatar">Admin</div>
+                </div>
+            </header>
+
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="page active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="icon-box blue"><i class="fas fa-coins"></i></div>
+                        <div class="stat-info">
+                            <h3>Total Revenue</h3>
+                            <p id="total-sales">₹ 0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="icon-box purple"><i class="fas fa-star"></i></div>
+                        <div class="stat-info">
+                            <h3>Lead Artist</h3>
+                            <p id="popular-item">N/A</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="icon-box green"><i class="fas fa-check-double"></i></div>
+                        <div class="stat-info">
+                            <h3>Bookings</h3>
+                            <p id="order-count">0 sessions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-row">
+                    <div class="table-container">
+                        <h2>Recent Appointments</h2>
+                        <table id="recent-orders-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Client</th>
+                                    <th>Artist</th>
+                                    <th>Sessions</th>
+                                    <th>Total Cost</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <div class="chart-dummy">
+                        <h2>Revenue Growth</h2>
+                        <div class="dummy-chart-bars">
+                            <div class="bar" style="height: 40%;"></div>
+                            <div class="bar" style="height: 70%;"></div>
+                            <div class="bar" style="height: 50%;"></div>
+                            <div class="bar" style="height: 90%;"></div>
+                            <div class="bar" style="height: 60%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- New Booking Section -->
+            <section id="orders" class="page">
+                <div class="form-container">
+                    <h2>Schedule Session</h2>
+                    <form id="order-form">
+                        <div class="form-group">
+                            <label>Client Name</label>
+                            <input type="text" id="cust-name" placeholder="Enter client name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" id="cust-phone" placeholder="Enter phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Select Artist</label>
+                            <select id="item-select" required></select>
+                        </div>
+                        <div class="form-group">
+                            <label>Number of Sessions</label>
+                            <input type="number" id="item-qty" value="1" min="1" required>
+                        </div>
+                        <button type="submit" class="btn-primary">Confirm Booking</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Artists Section -->
+            <section id="menu" class="page">
+                <div class="table-container full-width">
+                    <h2>Professional Artists</h2>
+                    <table id="menu-table">
+                        <thead>
+                            <tr>
+                                <th>Artist ID</th>
+                                <th>Name</th>
+                                <th>Specialty</th>
+                                <th>Base Fee</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Clients Section -->
+            <section id="customers" class="page">
+                <div class="table-container full-width">
+                    <h2>Member Directory</h2>
+                    <table id="customers-table">
+                        <thead>
+                            <tr>
+                                <th>Member ID</th>
+                                <th>Full Name</th>
+                                <th>Contact Information</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
